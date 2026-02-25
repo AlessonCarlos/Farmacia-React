@@ -1,3 +1,5 @@
+import ListaCategoria from "../components/categoria/listacategoria/ListaCategorias"
+
 function Home() {
   return (
     <>
@@ -6,7 +8,7 @@ function Home() {
           
           <div className="flex flex-col gap-4 items-center justify-center py-8">
             <h2 className="text-5xl font-bold">
-              Farma Cia
+              Farm Cia
             </h2>
 
             <p className="text-xl">
@@ -32,7 +34,7 @@ function Home() {
 
         </div>
       </div>
-
+        <ListaCategoria />
     </>
   )
 }

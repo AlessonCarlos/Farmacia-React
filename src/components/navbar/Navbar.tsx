@@ -9,7 +9,8 @@ function Navbar() {
                     <Link to='/home' className="text-2xl font-bold">Farm Cia</Link> 
                     <div className="flex gap-6">
                         Produtos
-                        Categorias
+                        <Link to='/categoria' className='hover:underline'>Categorias</Link>
+                        <Link to='/novacategoria' className='hover:underline'>Nova Categoria</Link>
                     </div>
                 </div>
             </div>
